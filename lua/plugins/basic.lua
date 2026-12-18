@@ -59,6 +59,11 @@ vim.opt.smarttab = true
 
 vim.opt.wrap = true
 
+-- UP & DOWN
+
+vim.keymap.set("n", "<M-k>", "<C-u>", { desc = "Scroll up half page and center" })
+vim.keymap.set("n", "<M-j>", "<C-d>", { desc = "Scroll down half page and center" })
+
 -- Buffer navigation
 vim.keymap.set("n", "<leader>n", "<CMD>bnext<CR>",   { desc = "Next buffer" })
 vim.keymap.set("n", "<leader>p", "<CMD>bprev<CR>",   { desc = "Prev buffer" })
