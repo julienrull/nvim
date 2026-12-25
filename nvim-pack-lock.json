@@ -1,13 +1,5 @@
 {
   "plugins": {
-    "gruber-darker.nvim": {
-      "rev": "0514d905174b5c17cbb016fa23fbf95adf777015",
-      "src": "https://github.com/blazkowolf/gruber-darker.nvim"
-    },
-    "gruvbox.nvim": {
-      "rev": "48262cda6a8a921b159c8ec3e21b48ccd870b7b2",
-      "src": "https://github.com/ellisonleao/gruvbox.nvim"
-    },
     "jai.vim": {
       "rev": "c5c9ec952fb4db2e5d71881dfd2d099c06725e68",
       "src": "https://github.com/rluba/jai.vim"
@@ -24,10 +16,6 @@
       "rev": "405e0ae1be9bde09a0678be6957ac5abaa37fdde",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
-    "neogit": {
-      "rev": "c8839987084ddcd971f6bee10aeb6de76888c338",
-      "src": "https://github.com/NeogitOrg/neogit.git"
-    },
     "nvim-lspconfig": {
       "rev": "7a253809d86cb404ca0d9047882fef8f5254350e",
       "src": "https://github.com/neovim/nvim-lspconfig"
@@ -36,18 +24,6 @@
       "rev": "e5761b293d91875585ff3d96b60fb9d7d778d30a",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
       "version": "'main'"
-    },
-    "oil.nvim": {
-      "rev": "4111fbea7a68b1f64527f3e531f78be895b286ee",
-      "src": "https://github.com/stevearc/oil.nvim"
-    },
-    "toggleterm.nvim": {
-      "rev": "9a88eae817ef395952e08650b3283726786fb5fb",
-      "src": "https://github.com/akinsho/toggleterm.nvim"
-    },
-    "vim-sjson": {
-      "rev": "5c1ee003665186c0e5d25293e9979c3274b063a0",
-      "src": "https://github.com/vim-scripts/vim-sjson"
     }
   }
 }
